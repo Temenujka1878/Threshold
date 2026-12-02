@@ -1,8 +1,23 @@
 {
   "format": 1,
   "name": "Games",
-  "updated": "2026-12-02T11:07:28.890Z",
+  "updated": "2026-12-02T11:09:21.463Z",
   "games": [
+    {
+      "id": "reverie",
+      "name": "Reverie",
+      "version": "1.0.0",
+      "build": 3,
+      "notes": "",
+      "url": "https://github.com/Temenujka1878/Threshold/releases/download/reverie-3/reverie-3.jar",
+      "size": 163917411,
+      "sizeMb": 156.3,
+      "sha256": "4c1d42fad9445d77442281836b68d0977df39bc817bcfc552f99842d8ebf8e1b",
+      "fabricId": "fabric-loader-0.19.5-1.21.1",
+      "fabricUrl": "fabric/fabric-loader-0.19.5-1.21.1.json",
+      "fabricSha256": "d20fce9baa2fb286b898adb232d8e019a8fa197d567437610641fd16248459bd",
+      "memoryGb": 0
+    },
     {
       "id": "threshold_reverie_demo",
       "name": "Threshold Reverie Demo",
@@ -19,7 +34,5 @@
       "memoryGb": 0
     }
   ],
-  "retired": [
-    "reverie"
-  ]
+  "retired": []
 }
