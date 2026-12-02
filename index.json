@@ -1,18 +1,18 @@
 {
   "format": 1,
   "name": "Games",
-  "updated": "2026-12-02T10:37:21.523Z",
+  "updated": "2026-12-02T10:41:34.846Z",
   "games": [
     {
       "id": "reverie",
       "name": "Reverie",
       "version": "1.0.0",
-      "build": 1,
+      "build": 2,
       "notes": "",
-      "url": "https://github.com/Temenujka1878/Threshold/releases/download/reverie-1/reverie-1.jar",
+      "url": "https://github.com/Temenujka1878/Threshold/releases/download/reverie-2/reverie-2.jar",
       "size": 163917411,
       "sizeMb": 156.3,
-      "sha256": "d8b166a66928172fce8c779eb181f41861ec8ec618cf605bee081fbb62cda0fe",
+      "sha256": "3eccc40eec3ee55f5fa76fa0b3be6df42c13d73bbde896f1d74fb173b69dbcd2",
       "fabricId": "fabric-loader-0.19.5-1.21.1",
       "fabricUrl": "fabric/fabric-loader-0.19.5-1.21.1.json",
       "fabricSha256": "d20fce9baa2fb286b898adb232d8e019a8fa197d567437610641fd16248459bd",
