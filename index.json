@@ -1,18 +1,18 @@
 {
   "format": 1,
   "name": "Games",
-  "updated": "2026-12-02T14:33:58.269Z",
+  "updated": "2026-12-02T14:52:29.915Z",
   "games": [
     {
       "id": "threshold_reverie_demo",
       "name": "Threshold Reverie Demo",
       "version": "1.0.0",
-      "build": 4,
+      "build": 5,
       "notes": "",
-      "url": "https://github.com/Temenujka1878/Threshold/releases/download/threshold_reverie_demo-4/threshold_reverie_demo-4.jar",
-      "size": 401526031,
+      "url": "https://github.com/Temenujka1878/Threshold/releases/download/threshold_reverie_demo-5/threshold_reverie_demo-5.jar",
+      "size": 401470397,
       "sizeMb": 382.9,
-      "sha256": "773e313108f235d8bb179277d0538e8eec18eec0ba2002cb5ae2d2e1625f6035",
+      "sha256": "a93c4f43a55b2804b2b8e295ef16404fad1469efbfd4562eca59634d7b3ecef4",
       "fabricId": "fabric-loader-0.19.5-1.21.1",
       "fabricUrl": "fabric/fabric-loader-0.19.5-1.21.1.json",
       "fabricSha256": "d20fce9baa2fb286b898adb232d8e019a8fa197d567437610641fd16248459bd",
