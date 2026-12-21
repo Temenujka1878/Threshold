@@ -1,23 +1,8 @@
 {
   "format": 1,
   "name": "Games",
-  "updated": "2026-12-21T16:35:21.676Z",
+  "updated": "2026-12-21T17:27:48.339Z",
   "games": [
-    {
-      "id": "game_1_1",
-      "name": "Книга 1, Глава 1",
-      "version": "1.0.0",
-      "build": 2,
-      "notes": "Глава 1 от книгата на Пехотинеца",
-      "url": "https://github.com/Temenujka1878/Threshold/releases/download/game_1_1-2/game_1_1-2.jar",
-      "size": 371763801,
-      "sizeMb": 354.5,
-      "sha256": "3577a9802acae9c91bea64cc6155a12ba1d93428c953931f3cbde476566ac60e",
-      "fabricId": "fabric-loader-0.19.5-1.21.1",
-      "fabricUrl": "fabric/fabric-loader-0.19.5-1.21.1.json",
-      "fabricSha256": "d20fce9baa2fb286b898adb232d8e019a8fa197d567437610641fd16248459bd",
-      "memoryGb": 0
-    },
     {
       "id": "threshold",
       "name": "Threshold Пролог",
@@ -36,6 +21,7 @@
   ],
   "retired": [
     "reverie",
-    "threshold_reverie_demo"
+    "threshold_reverie_demo",
+    "game_1_1"
   ]
 }
