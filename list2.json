@@ -1,23 +1,8 @@
 {
   "format": 2,
   "name": "Games",
-  "updated": "2026-12-28T00:55:46.180Z",
+  "updated": "2026-12-28T01:47:39.560Z",
   "games": [
-    {
-      "id": "kletvenitsi",
-      "name": "Клетвеници",
-      "version": "1.0.0",
-      "build": 1,
-      "notes": "",
-      "url": "https://github.com/Temenujka1878/Threshold/releases/download/kletvenitsi-1/kletvenitsi-1.jar",
-      "size": 684165432,
-      "sizeMb": 652.5,
-      "sha256": "41aa4a6468962a90886d1ef86b81716bb3291f00750578cbdaca77d3e85f19a6",
-      "fabricId": "fabric-loader-0.19.5-1.21.1",
-      "fabricUrl": "fabric/fabric-loader-0.19.5-1.21.1-d20fce9b.json",
-      "fabricSha256": "d20fce9baa2fb286b898adb232d8e019a8fa197d567437610641fd16248459bd",
-      "memoryGb": 0
-    },
     {
       "id": "game_1_1",
       "name": "Книга 1, Глава 1",
@@ -51,7 +36,8 @@
   ],
   "retired": [
     "reverie",
-    "threshold_reverie_demo"
+    "threshold_reverie_demo",
+    "kletvenitsi"
   ],
   "needs": 2
 }
