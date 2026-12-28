@@ -1,0 +1,42 @@
+{
+  "format": 2,
+  "name": "Games",
+  "updated": "2026-12-28T00:50:26.410Z",
+  "games": [
+    {
+      "id": "game_1_1",
+      "name": "Книга 1, Глава 1",
+      "version": "1.0.0",
+      "build": 3,
+      "notes": "",
+      "url": "https://github.com/Temenujka1878/Threshold/releases/download/game_1_1-3/game_1_1-3.jar",
+      "size": 413923791,
+      "sizeMb": 394.7,
+      "sha256": "19fdbe99d657abee6b447dbbc02baed0ccc0c11f35d9203078d29221715cce29",
+      "fabricId": "fabric-loader-0.19.5-1.21.1",
+      "fabricUrl": "fabric/fabric-loader-0.19.5-1.21.1-d20fce9b.json",
+      "fabricSha256": "d20fce9baa2fb286b898adb232d8e019a8fa197d567437610641fd16248459bd",
+      "memoryGb": 0
+    },
+    {
+      "id": "threshold",
+      "name": "Threshold Пролог",
+      "version": "1.0.0",
+      "build": 1,
+      "notes": "Версията, която играхте",
+      "url": "https://github.com/Temenujka1878/Threshold/releases/download/threshold-1/threshold-1.jar",
+      "size": 406152677,
+      "sizeMb": 387.3,
+      "sha256": "f8c163d66a06240e40147284deb43a0b712d4e4196a41b0cbd691b427cb74b42",
+      "fabricId": "fabric-loader-0.19.5-1.21.1",
+      "fabricUrl": "fabric/fabric-loader-0.19.5-1.21.1-d20fce9b.json",
+      "fabricSha256": "d20fce9baa2fb286b898adb232d8e019a8fa197d567437610641fd16248459bd",
+      "memoryGb": 0
+    }
+  ],
+  "retired": [
+    "reverie",
+    "threshold_reverie_demo"
+  ],
+  "needs": 2
+}
